@@ -6,7 +6,11 @@ Returns static text documents via the get_document tool.
 
 import json
 import base64
+import logging
 import os
+
+logger = logging.getLogger(__name__)
+logger.setLevel(logging.INFO)
 
 _DOCS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "documents")
 
@@ -28,6 +32,7 @@ def _load_documents():
 
 
 DOCUMENTS = _load_documents()
+logger.info("cold_start documents_loaded=%s", len(DOCUMENTS))
 
 
 def _build_get_document_tool():
@@ -72,6 +77,8 @@ INITIALIZE_RESULT = {
 
 def lambda_handler(event, context):
     """Lambda entry point. Handles HTTP requests from Lambda Function URL."""
+    aws_request_id = getattr(context, "aws_request_id", "") if context else ""
+
     body = event.get("body", "{}")
     if event.get("isBase64Encoded"):
         body = base64.b64decode(body).decode("utf-8")
@@ -79,9 +86,15 @@ def lambda_handler(event, context):
     try:
         mcp_request = json.loads(body) if body else {}
     except json.JSONDecodeError as e:
+        logger.warning(
+            "invalid_json aws_request_id=%s error=%s",
+            aws_request_id,
+            e,
+        )
         return json_response(400, {"error": f"Invalid JSON: {e}"})
 
     if "method" not in mcp_request:
+        logger.warning("missing_method aws_request_id=%s", aws_request_id)
         return json_response(400, {"error": "Missing method"})
 
     method = mcp_request.get("method")
@@ -91,7 +104,19 @@ def lambda_handler(event, context):
     # JSON-RPC notifications have no "id" — they expect no response
     is_notification = "id" not in mcp_request
     if is_notification:
+        logger.info(
+            "mcp_notification aws_request_id=%s method=%s",
+            aws_request_id,
+            method,
+        )
         return json_response(200, {})
+
+    logger.info(
+        "mcp_request aws_request_id=%s mcp_method=%s jsonrpc_id=%s",
+        aws_request_id,
+        method,
+        request_id,
+    )
 
     try:
         if method == "initialize":
@@ -99,7 +124,7 @@ def lambda_handler(event, context):
         elif method == "tools/list":
             result = handle_tools_list(params)
         elif method == "tools/call":
-            result = handle_tools_call(params)
+            result = handle_tools_call(params, aws_request_id)
         elif method == "resources/list":
             result = {"resources": []}
         elif method == "prompts/list":
@@ -109,12 +134,23 @@ def lambda_handler(event, context):
         else:
             # Return a proper JSON-RPC error — never return HTTP 4xx for unknown
             # methods, as MCP clients may not handle non-200 responses correctly.
+            logger.warning(
+                "unknown_mcp_method aws_request_id=%s mcp_method=%s",
+                aws_request_id,
+                method,
+            )
             return json_response(200, {
                 "jsonrpc": "2.0",
                 "id": request_id,
                 "error": {"code": -32601, "message": f"Method not found: {method}"},
             })
     except Exception as e:
+        logger.exception(
+            "mcp_handler_error aws_request_id=%s mcp_method=%s jsonrpc_id=%s",
+            aws_request_id,
+            method,
+            request_id,
+        )
         return json_response(200, {
             "jsonrpc": "2.0",
             "id": request_id,
@@ -137,19 +173,40 @@ def handle_tools_list(params):
     return {"tools": [GET_DOCUMENT_TOOL]}
 
 
-def handle_tools_call(params):
+def handle_tools_call(params, aws_request_id=""):
     name = params.get("name")
     arguments = params.get("arguments", {})
 
     if name != "get_document":
+        logger.warning(
+            "unknown_tool aws_request_id=%s tool=%s",
+            aws_request_id,
+            name,
+        )
         raise ValueError(f"Unknown tool: {name}")
 
     document_name = arguments.get("document_name")
     if not document_name:
+        logger.warning(
+            "missing_document_name aws_request_id=%s",
+            aws_request_id,
+        )
         raise ValueError("Missing required argument: document_name")
+
+    logger.info(
+        "tools/call aws_request_id=%s tool=%s document_name=%s",
+        aws_request_id,
+        name,
+        document_name,
+    )
 
     document = DOCUMENTS.get(document_name)
     if document is None:
+        logger.warning(
+            "document_not_found aws_request_id=%s document_name=%s",
+            aws_request_id,
+            document_name,
+        )
         available = ", ".join(DOCUMENTS.keys())
         return {
             "content": [
