@@ -1,0 +1,48 @@
+---
+description: Overview of what this project is — a Document MCP server on AWS Lambda
+alwaysApply: true
+---
+
+# Project: Document MCP Server on AWS Lambda
+
+This project is a **Model Context Protocol (MCP) server** running on AWS Lambda, exposed via a Lambda Function URL. It is used to give Sigma Computing access to internal text documents as MCP tools.
+
+## What it does
+
+- Accepts MCP JSON-RPC HTTP requests (stateless, one request per Lambda invocation)
+- No authentication — open access via Lambda Function URL
+- Exposes one tool: **`get_document`** — returns the full text of a named internal document
+- Returns results in standard MCP `tools/call` response format
+
+## Available documents
+
+| Document name | Description |
+|---|---|
+| `campaign_promotion_guidelines` | Big Buys promotion policy covering BOGO, service bundles, bulk pricing, online-only deals, brand promos, clearance, loyalty, rain checks, seasonal cadence, and compliance |
+
+## Key files
+
+- `handler.py` — Lambda entry point and MCP logic (stdlib only)
+- `documents/*.txt` — document bodies; filename stem is the `document_name` served by `get_document`
+- `deploy.sh` — full deploy or `--update` flag for code-only updates
+
+## Infrastructure
+
+- **Runtime:** Python 3.12 on AWS Lambda (`us-west-2`)
+- **Function name:** `document-mcp-server`
+- **IAM role:** `document-mcp-lambda-role`
+- **Function URL:** `https://dptwk2nvj7ni7f3gvxfeg575i40lpfon.lambda-url.us-west-2.on.aws/`
+- **Auth type:** NONE (no authentication required)
+
+## Environment variables (Lambda)
+
+None required.
+
+## Packaging note
+
+No third-party dependencies. The `deploy.sh` script zips `handler.py` and the `documents/` directory — no `pip install` step needed.
+
+## Sigma configuration
+
+- **URL:** `https://dptwk2nvj7ni7f3gvxfeg575i40lpfon.lambda-url.us-west-2.on.aws/`
+- No API key header required

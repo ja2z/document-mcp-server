@@ -1,0 +1,317 @@
+BIG BUYS ELECTRONIC RETAIL SUPERSTORE
+Campaign Promotion Guidelines
+==============================
+
+OVERVIEW
+--------
+These guidelines govern the planning, approval, execution, and evaluation of
+all promotional campaigns at Big Buys. All promotions must be reviewed by the
+Merchandising and Marketing teams before launch, and must comply with pricing
+policy, vendor co-op agreements, and applicable consumer protection regulations.
+
+─────────────────────────────────────────────────────────────────────────────
+1. BUY ONE GET ONE FREE (BOGO)
+─────────────────────────────────────────────────────────────────────────────
+
+1.1 Eligibility
+  - BOGO promotions apply to identical SKUs unless explicitly designated as
+    "mix-and-match BOGO" in the campaign brief.
+  - The free item is always equal to or lesser in value than the paid item.
+  - Items already on clearance, open-box, or door-buster pricing are excluded
+    unless a Category Manager grants a written exception.
+
+1.2 Category Restrictions
+  - Permitted categories: Small appliances, home audio, accessories, cables &
+    peripherals, portable speakers, smart home devices, and personal care
+    electronics.
+  - Excluded categories by default: Major appliances (refrigerators, ranges,
+    washers/dryers), laptops, desktops, TVs 55" and larger, gaming consoles,
+    and mobile phones under carrier contract.
+  - Category exclusions may be overridden with VP-Merchandising approval and
+    vendor consent documented in writing.
+
+1.3 Stacking and Combination Rules
+  - BOGO offers may NOT be combined with any percentage-off coupon or
+    loyalty reward redemption on the same transaction line.
+  - A customer may use a Big Buys Rewards gift certificate on the paid item
+    only; the free item is excluded from further discounting.
+  - Only one BOGO offer may apply per qualifying item per transaction.
+
+1.4 Duration and Signage
+  - Standard BOGO campaign window: 7–14 days.
+  - Shelf tags must display "Free item of equal or lesser value" with the
+    qualifying SKU(s) listed on the reverse.
+  - Digital and print ads must include "while supplies last" and the
+    exact offer end date.
+
+─────────────────────────────────────────────────────────────────────────────
+2. SERVICE & CONTRACT BUNDLE DISCOUNTS
+─────────────────────────────────────────────────────────────────────────────
+
+Big Buys generates significant margin through service attachments. Bundle
+discounts incentivize customers to add a service at the point of sale.
+
+2.1 Extended Warranty (Protection Plan)
+  - Customers who purchase a qualifying product AND a Big Buys Protection
+    Plan (BBPP) in the same transaction receive a discount on the product
+    (not the plan) as follows:
+
+      Product price range  | Discount on product
+      ---------------------|---------------------
+      $100 – $499          | 5%
+      $500 – $999          | 7%
+      $1,000 – $1,999      | 10%
+      $2,000+              | 12%
+
+  - Warranty must cover the purchased item (no cross-SKU warranty bundling
+    for this discount tier).
+  - Discount is applied at POS automatically when both items are scanned.
+
+2.2 Home Installation & Delivery Services
+  - Add Big Buys Home Installation or White-Glove Delivery to a qualifying
+    major appliance or TV (65"+ or OLED/QLED) and receive:
+      • 8% off the product, OR
+      • Free haul-away of the old unit (valued at $49.99).
+  - Customer chooses one benefit at checkout; discount cannot be split.
+  - Applicable installation SKUs must be listed on the campaign's approved
+    SKU sheet prior to campaign launch.
+
+2.3 Tech Support Subscriptions (Big Buys TechCare)
+  - Purchasing any laptop, desktop, or tablet with a TechCare Annual Plan
+    ($149.99/yr) qualifies for:
+      • $50 off the device (minimum device price $399), OR
+      • A complimentary accessory bundle up to $39.99 MSRP (pre-selected
+        by Merchandising; no substitutions).
+  - TechCare Monthly Plan purchases do not qualify for this discount.
+
+2.4 General Bundle Rules
+  - Service discounts are applied post-tax calculation on the product only.
+  - Service discounts may be combined with manufacturer instant rebates
+    unless the rebate form explicitly prohibits combination offers.
+  - Bundle discount promotions run in 30-day cycles aligned to the fiscal
+    monthly calendar.
+
+─────────────────────────────────────────────────────────────────────────────
+3. BULK PURCHASE PROMOTIONS
+─────────────────────────────────────────────────────────────────────────────
+
+3.1 Consumer Bulk Tiers
+  Bulk pricing is available in-store and online for qualifying SKUs tagged
+  "Bulk Eligible" in the product catalog.
+
+      Quantity purchased  | Discount per unit
+      --------------------|------------------
+      2 – 3 units         | 5% off each
+      4 – 9 units         | 10% off each
+      10+ units           | 15% off each (requires in-store associate approval
+                          | for quantities 20+ to prevent reseller abuse)
+
+  - Eligible categories: batteries, light bulbs, cables, ink/toner cartridges,
+    smart plugs, surge protectors, and seasonal accessories.
+  - Limit of one bulk tier per SKU per household per day (enforced via
+    loyalty account or credit card matching at POS).
+
+3.2 Business / Pro Bulk Orders
+  - Big Buys Business Account holders may negotiate custom bulk pricing
+    through the B2B Sales Desk for orders exceeding $5,000.
+  - B2B bulk pricing is documented on a signed quote and is not combinable
+    with any in-store or public promotional pricing.
+  - B2B orders of 50+ units require a 48-hour fulfillment notice.
+
+─────────────────────────────────────────────────────────────────────────────
+4. ONLINE-ONLY & LIMITED-TIME DEALS
+─────────────────────────────────────────────────────────────────────────────
+
+4.1 Designation Requirements
+  - A promotion is "Online-Only" if it is not reflected in in-store POS pricing.
+  - Online-Only must be clearly labeled on BigBuys.com product pages,
+    promotional emails, and all digital ad creatives.
+  - Associates are not authorized to honor Online-Only pricing in-store
+    except via the Price Match Policy (see Section 8).
+
+4.2 Duration Limits
+  - Flash deals: maximum 24 hours. Must display a live countdown timer.
+  - Weekend deals: Friday 12:01 AM – Sunday 11:59 PM local time.
+  - Online-Only extended deals: maximum 14 calendar days.
+  - All deal end times are Eastern Time unless otherwise specified.
+
+4.3 Inventory and Availability
+  - Online-Only deals must have confirmed warehouse inventory allocated
+    before the deal goes live. Marketing may not promote items with fewer
+    than 50 units available without Director-level approval.
+  - "While supplies last" language is mandatory for all flash deals.
+  - Backorder offers during Online-Only windows require customer disclosure
+    of estimated ship date at time of purchase.
+
+4.4 Promotional Codes
+  - Promo codes for Online-Only deals must be single-use per customer
+    account or broad-access with a redemption cap configured in the
+    e-commerce platform before campaign launch.
+  - Promo codes expire at the end of the deal window; no extensions without
+    a new campaign brief.
+
+─────────────────────────────────────────────────────────────────────────────
+5. BRAND-SPECIFIC PROMOTIONS
+─────────────────────────────────────────────────────────────────────────────
+
+5.1 Co-Op Funding
+  - Vendor co-op funds must be confirmed in writing (email or vendor portal
+    approval) before a brand-specific promotion is announced.
+  - Co-op funded campaigns must follow the vendor's brand guidelines
+    (logo usage, creative restrictions, approved messaging).
+  - Big Buys Finance must receive the co-op claim documentation within
+    15 business days of campaign end to ensure reimbursement.
+
+5.2 Exclusivity Windows
+  - Some vendors grant Big Buys exclusive promotional pricing for a defined
+    window (typically 7–30 days). During this period:
+      • The promoted SKU(s) may not appear in a competing retailer's ad
+        at a lower price (subject to the vendor's MAP policy).
+      • Big Buys may not extend the exclusive pricing beyond the agreed
+        window without a written amendment from the vendor.
+
+5.3 MAP (Minimum Advertised Price) Compliance
+  - All advertised prices must meet or exceed the vendor's current MAP.
+  - MAP violations must be escalated to Merchandising within 24 hours
+    of discovery. Do not adjust pricing unilaterally.
+  - In-store shelf pricing is exempt from MAP rules per most vendor
+    agreements, but must be documented in the campaign notes.
+
+5.4 Brand-Funded Gift-With-Purchase (GWP)
+  - Vendor-supplied GWP items (e.g., branded accessories, trial software)
+    must be inventoried separately and tracked against the agreed GWP
+    allocation in the campaign brief.
+  - GWP items are not returnable separately; they are forfeited upon return
+    of the qualifying product.
+
+─────────────────────────────────────────────────────────────────────────────
+6. CLEARANCE & OPEN-BOX PRICING
+─────────────────────────────────────────────────────────────────────────────
+
+6.1 Clearance Tiers
+  Items are marked down in clearance stages:
+
+      Stage         | Discount off original retail
+      --------------|------------------------------
+      Clearance 1   | 20%
+      Clearance 2   | 35%
+      Clearance 3   | 50%
+      Final Clearance | 60–75% (approved by Store Manager)
+
+  - Items remain in each stage for a minimum of 14 days before advancing
+    unless directed otherwise by Merchandising.
+
+6.2 Open-Box Grading
+  - Grade A (Excellent): Original packaging, minimal signs of use → 10–15% off
+  - Grade B (Good): Missing accessories or minor cosmetic marks → 20–30% off
+  - Grade C (Fair): Visible wear, all functions verified → 35–45% off
+  - Open-box items carry a 15-day return window (no exchanges).
+
+6.3 Promotion Stacking on Clearance/Open-Box
+  - Clearance and open-box items are excluded from all coupon and loyalty
+    discount stacking unless the campaign brief explicitly includes them.
+  - BOGO and bulk pricing do not apply to clearance or open-box SKUs.
+
+─────────────────────────────────────────────────────────────────────────────
+7. LOYALTY & REWARDS PROGRAM PROMOTIONS
+─────────────────────────────────────────────────────────────────────────────
+
+7.1 Big Buys Rewards Points
+  - Standard earn rate: 1 point per $1 spent.
+  - Promotional earn events (e.g., "Double Points Weekend") must be
+    configured in the loyalty platform at least 72 hours before launch.
+  - Points earned during a promotional period post to the account within
+    7 business days of transaction settlement.
+
+7.2 Bonus Points Offers
+  - Category-specific bonus point campaigns (e.g., "Earn 5x points on all
+    TVs this weekend") require Category Manager sign-off and a loyalty
+    platform change request ticket opened at least 5 business days prior.
+
+7.3 Reward Redemption During Promotions
+  - Rewards points may be redeemed as a discount on any non-clearance,
+    non-open-box, non-BOGO-free item.
+  - Minimum redemption: 500 points ($5 value).
+  - Points cannot be redeemed for cash, gift cards, or service plans.
+
+7.4 Member-Exclusive Pricing
+  - "Members Only" prices are displayed to logged-in Rewards members and
+    Big Buys app users. These prices must not be advertised on public-facing
+    channels (print, unauthenticated web pages, or broadcast media).
+
+─────────────────────────────────────────────────────────────────────────────
+8. RAIN CHECK & PRICE MATCH POLICIES
+─────────────────────────────────────────────────────────────────────────────
+
+8.1 Rain Checks
+  - Rain checks are issued when an advertised in-store promotion item is
+    out of stock. Rain checks are valid for 30 days from issuance.
+  - Rain checks are not issued for: Online-Only deals, door-busters,
+    limited-quantity flash sales, or clearance items.
+  - Rain check redemption is limited to the quantity originally advertised
+    per customer.
+
+8.2 Price Match
+  - Big Buys will match a lower price from an authorized U.S. retailer on
+    identical (same brand, model, and configuration) in-stock items.
+  - Price match applies at time of purchase or within 15 days post-purchase
+    (bring receipt or order confirmation).
+  - Exclusions: marketplace sellers (Amazon third-party, eBay), membership
+    clubs (Costco, Sam's Club), liquidation retailers, and competitor
+    Online-Only or limited-time flash deals.
+
+─────────────────────────────────────────────────────────────────────────────
+9. SEASONAL & HOLIDAY PROMOTION CADENCE
+─────────────────────────────────────────────────────────────────────────────
+
+Big Buys observes the following annual promotional peaks. Campaign briefs
+must be submitted to Merchandising by the lead times noted.
+
+  Event                     | Typical Dates         | Brief Due
+  --------------------------|-----------------------|------------------
+  New Year Tech Refresh      | Jan 1–15              | Dec 1
+  Tax Season Deals           | Feb 15 – Apr 15       | Jan 15
+  Memorial Day Sale          | Memorial Day weekend  | Apr 15
+  Father's Day Promo         | 2 weeks pre-Father's  | May 1
+  Back to School             | Jul 15 – Aug 31       | Jun 1
+  Labor Day Sale             | Labor Day weekend     | Jul 15
+  Autumn Upgrade Event       | Oct 1–15              | Aug 15
+  Pre-Black Friday           | Nov 1–21              | Sep 15
+  Black Friday / Cyber Monday| Nov 22 – Dec 2        | Oct 1
+  Holiday Gift Guide         | Dec 1–24              | Oct 15
+  After-Christmas Clearance  | Dec 26 – Dec 31       | Nov 15
+
+  - All seasonal campaigns must include a defined end date and a post-event
+    performance review submitted within 10 business days of campaign close.
+  - Unsold seasonal promotional inventory transitions to Clearance Stage 1
+    on the first business day after campaign end.
+
+─────────────────────────────────────────────────────────────────────────────
+10. GENERAL CAMPAIGN APPROVAL & COMPLIANCE
+─────────────────────────────────────────────────────────────────────────────
+
+10.1 Approval Chain
+  - Store-level promotions (single location): Store Manager + Regional
+    Merchandising Coordinator sign-off.
+  - Regional promotions: VP Merchandising + VP Marketing sign-off.
+  - National promotions: C-suite review required; final sign-off by CMO.
+
+10.2 Legal & Regulatory
+  - All promotions must comply with FTC promotional pricing guidelines.
+    "Was / Now" pricing requires that the "Was" price reflects the item's
+    genuine prevailing price for at least 28 of the prior 90 days.
+  - Sweepstakes or contest elements require Legal review and, in applicable
+    states, registration and bonding.
+  - Accessibility: all digital promotional assets must meet WCAG 2.1 AA
+    standards (alt text, color contrast, screen-reader compatibility).
+
+10.3 Post-Campaign Review
+  - Every campaign with a budget exceeding $10,000 requires a post-mortem
+    report covering: units sold, revenue, margin impact, attachment rate
+    (for service bundle campaigns), and customer satisfaction score.
+  - Reports are filed in the Campaign Management System within 10 business
+    days of campaign close and retained for 3 years.
+
+─────────────────────────────────────────────────────────────────────────────
+END OF DOCUMENT
+─────────────────────────────────────────────────────────────────────────────
